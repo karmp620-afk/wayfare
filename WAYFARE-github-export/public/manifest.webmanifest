@@ -1,0 +1,17 @@
+{
+  "name": "WAYFARE — Personal AI Travel Companion & Passkey Wallet",
+  "short_name": "WAYFARE",
+  "description": "Season-aware travel discovery, budget hotels, Google Maps reviews, direct airline & rail booking redirects, and offline-ready digital passkey wallet.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#162936",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
